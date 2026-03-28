@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Documentation</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>📚 Project Documentation Explorer</h1>
+  <ul>
+    {% for readme in readmes %}
+      <li><a href="/readme/{{ readme }}">{{ readme }}</a></li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
